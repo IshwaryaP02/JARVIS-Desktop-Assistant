@@ -87,3 +87,6 @@ If you don't want to install python and python packages but want to use _**Jarvi
 
 But an problem will arise when opening computer apps because of an application path so you can contact me at the time when you download the EXE File. <br>
 Mail ID: ksrisayee@gmail.com
+
+
+This change is for main branch done by Ishwarya P
