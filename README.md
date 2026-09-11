@@ -28,6 +28,7 @@ Copy the lines given below and paste it in your **cmd(command prompt)** or **Pow
 You should also have a mic to speak with _**Jarvis**_
 
 ## Commands
+demo
 
 To get _**Jarvis**_ in your control use this keywords while asking something to _**Jarvis**_.
 
